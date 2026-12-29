@@ -83,7 +83,7 @@ body{background:linear-gradient(160deg,color-mix(in srgb,#6d3fd1 12%,var(--bg)),
 </main>
 <script>
 // /exec ile biten Web uygulaması adresini tırnakların arasına yapıştırın.
-const TABLO_URL="https://script.google.com/macros/s/AKfycbwaow_DtiTYIYYUXRDlpqQNK_x1oL62hPaXsZSzf0b13y3GT8ZfQYwNOD1Vv1NVyOm-/exec";
+const TABLO_URL="https://script.google.com/macros/s/AKfycbxLDXDg6Xc4myf7LCN3H3XBxnVq7EHqX1EwXdTrxuS7Nt61V5izTw3kkdhgKW96QKJq/exec";
 function gonder(veri){const y=document.getElementById("tablo");y.textContent="Gönderiliyor…";
 fetch(TABLO_URL,{method:"POST",body:JSON.stringify(veri)}).then(r=>r.json()).then(j=>{if(!j.ok)throw 0;y.textContent="Yanıtın kaydedildi."}).catch(()=>{y.textContent="Gönderilemedi. Öğretmenine haber ver."})}
 const $=id=>document.getElementById(id);
